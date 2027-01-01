@@ -41,7 +41,7 @@ I build tools that turn messy inputs into finished output — manga pages into r
 | **Manhwa Panel Editor** | Desktop GUI to merge, auto-detect, crop, resize, and export manga/manhwa panels, with Gemini-powered merge/split suggestions. |
 | **DevEvent** | Full-stack developer events platform with search, filters, CRUD, and image uploads — Next.js 15, TypeScript, MongoDB, Cloudinary. |
 | **Real English** | Interactive American English pronunciation guide for connected speech — click a word to see how native speakers blend it. |
-| **Voidorium** | macOS macro utility built in Swift with automation triggers, sticky keys, and side-button tools. |
+| **[Voidorium](https://github.com/VOIDORITE/voidorium)** | Native macOS macro suite for Blox Fruits — Soru proximity trigger, Sticky Keys, side-button key spam, master toggle, and a Liquid Glass UI. |
 
 > Most project repos are currently private. If you'd like a walkthrough or demo, reach out on GitHub.
 
